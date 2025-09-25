@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <?xml version="1.0" encoding="utf-8"?>
+
+        <item
+            android:id="@+id/nav_home"
+            android:title="Home"
+            android:icon="@android:drawable/ic_menu_view" />
+        <item
+            android:id="@+id/nav_dash"
+            android:title="Dash"
+            android:icon="@android:drawable/ic_menu_manage" />
+        <item
+            android:id="@+id/nav_exit"
+            android:title="Exit"
+            android:icon="@android:drawable/ic_menu_close_clear_cancel" />
+
+
+</menu>
